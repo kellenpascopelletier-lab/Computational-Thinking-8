@@ -1,0 +1,5 @@
+name = input("What is your name? ")
+print(f"Hello {name} and welcome to CT8")
+input()
+name = input("what is your favorite color? ")
+print(f"OOOOOooooh {name} I like that color, Good choice")
